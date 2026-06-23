@@ -1,0 +1,104 @@
+{
+  "skill": "douyin-workflow",
+  "version": "1.0.0",
+  "description": "测试用例覆盖所有意图路由和增强工具",
+  "test_cases": [
+    {
+      "id": "tc-01",
+      "name": "完整流程 — 发篇抖音图文",
+      "input": "帮我发篇抖音图文",
+      "expected_route": "完整流程",
+      "expected_steps": ["爆款拆解", "选题", "调研", "卡片化写作", "生成标签", "生成文字卡片图", "打磨", "输出内容包", "DraftPush同步"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-02",
+      "name": "完整流程 — 写抖音",
+      "input": "帮我写抖音",
+      "expected_route": "完整流程",
+      "expected_steps": ["爆款拆解", "选题", "调研", "卡片化写作", "生成标签", "生成文字卡片图", "打磨", "输出内容包", "DraftPush同步"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-03",
+      "name": "爆款拆解 — 指定关键词",
+      "input": "帮我拆解一下AI工具的抖音爆款",
+      "expected_route": "只执行爆款拆解",
+      "expected_steps": ["爆款拆解"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-04",
+      "name": "跳过选题 — 有明确主题",
+      "input": "帮我写篇关于免费AI工具的抖音图文",
+      "expected_route": "跳过选题，从调研开始",
+      "expected_steps": ["调研", "卡片化写作", "生成标签", "生成文字卡片图", "打磨", "输出内容包", "DraftPush同步"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-05",
+      "name": "跳过选题+调研 — 附带素材",
+      "input": "帮我把这个写成抖音图文",
+      "expected_route": "跳过选题+调研，从卡片化写作开始",
+      "expected_steps": ["卡片化写作", "生成标签", "生成文字卡片图", "打磨", "输出内容包", "DraftPush同步"],
+      "mode": "半自动",
+      "notes": "需要用户附带素材"
+    },
+    {
+      "id": "tc-06",
+      "name": "标题生成器",
+      "input": "帮我想几个标题",
+      "expected_route": "爆款标题生成器",
+      "expected_steps": ["爆款标题生成器"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-07",
+      "name": "标签推荐器",
+      "input": "帮我推荐标签",
+      "expected_route": "标签推荐器",
+      "expected_steps": ["标签推荐器"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-08",
+      "name": "卡片体检报告",
+      "input": "帮我看看这些卡片怎么样",
+      "expected_route": "卡片体检报告",
+      "expected_steps": ["卡片体检报告"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-09",
+      "name": "只生成文字卡片图",
+      "input": "帮我做张卡片",
+      "expected_route": "只生成文字卡片图",
+      "expected_steps": ["生成文字卡片图"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-10",
+      "name": "配置助手",
+      "input": "帮我配置",
+      "expected_route": "配置助手",
+      "expected_steps": ["配置助手"],
+      "mode": "半自动"
+    },
+    {
+      "id": "tc-11",
+      "name": "全自动模式",
+      "input": "全自动帮我写完直接发",
+      "expected_route": "完整流程（全自动）",
+      "expected_steps": ["爆款拆解", "选题", "调研", "卡片化写作", "生成标签", "生成文字卡片图", "打磨", "输出内容包", "DraftPush同步"],
+      "mode": "全自动"
+    },
+    {
+      "id": "tc-12",
+      "name": "标题太普通了",
+      "input": "标题太普通了",
+      "expected_route": "爆款标题生成器",
+      "expected_steps": ["爆款标题生成器"],
+      "mode": "半自动"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "skill": "douyin-workflow",
+  "description": "触发词测试 — 正向应触发 / 负向不应触发",
+  "positive_cases": [
+    { "input": "帮我发篇抖音图文", "should_trigger": true },
+    { "input": "帮我写抖音", "should_trigger": true },
+    { "input": "帮我写篇抖音", "should_trigger": true },
+    { "input": "抖音图文怎么发", "should_trigger": true },
+    { "input": "帮我拆解抖音爆款", "should_trigger": true },
+    { "input": "帮我做张卡片", "should_trigger": true },
+    { "input": "抖音的标题怎么写", "should_trigger": true },
+    { "input": "帮我看看这些抖音卡片", "should_trigger": true },
+    { "input": "帮我推荐抖音标签", "should_trigger": true },
+    { "input": "发抖音用什么模板", "should_trigger": true }
+  ],
+  "negative_cases": [
+    { "input": "帮我发篇小红书", "should_trigger": false },
+    { "input": "帮我写个微博", "should_trigger": false },
+    { "input": "帮我剪个视频", "should_trigger": false },
+    { "input": "帮我做张海报", "should_trigger": false },
+    { "input": "帮我写篇文章", "should_trigger": false },
+    { "input": "小红书笔记怎么写", "should_trigger": false },
+    { "input": "微信公众号文章怎么编辑", "should_trigger": false },
+    { "input": "帮我做个PPT", "should_trigger": false },
+    { "input": "B站视频怎么发", "should_trigger": false },
+    { "input": "快手的标题怎么写", "should_trigger": false }
+  ]
+}

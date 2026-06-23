@@ -1,0 +1,32 @@
+{
+  "author": "你的抖音昵称",
+  "obsidian_vault_path": "/path/to/your/obsidian/vault",
+  "obsidian素材库_folder": "13-抖音",
+  "default_style": "干货",
+  "anysearch_platforms": ["douyin"],
+  "proxy": {
+    "http": "",
+    "https": ""
+  },
+  "topic_sources": {
+    "tech": ["抖音热榜", "知乎热榜", "微博热搜"],
+    "knowledge": ["抖音知识区", "B站热门", "得到"],
+    "lifestyle": ["抖音生活区", "小红书热搜", "微博热搜"],
+    "career": ["抖音职场区", "脉脉", "LinkedIn"]
+  },
+  "agnes_api_key": "",
+  "sensenova_api_key": "",
+  "image_api_keys": [
+    { "provider": "agnes", "key_field": "agnes_api_key" },
+    { "provider": "sensenova", "key_field": "sensenova_api_key" }
+  ],
+  "output_dir": "output",
+  "card_style": "clean",
+  "max_cards": 10,
+  "chars_per_card": 150,
+  "default_tags_count": 5,
+  "draftpush": {
+    "enabled": false,
+    "sync_dir": "13-抖音/待同步"
+  }
+}
