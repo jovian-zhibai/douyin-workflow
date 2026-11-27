@@ -198,6 +198,17 @@ douyin-workflow/
 
 ---
 
+## 测试用例（evals）
+
+`evals/` 目录存放两类意图路由核对用例；仓库当前不带独立自动化执行器，按以下方式手动核对：
+
+- **`evals/evals.json`** — 12 条流程路由用例。每条包含 `input`（用户指令）、`expected_route`（应进入的流程）、`expected_steps`（应执行的步骤序列）、`mode`（半自动 / 全自动）。在 Agent 会话中逐条输入 `input`，比对实际路由与步骤是否与期望值一致。
+- **`evals/trigger_eval.json`** — 触发词用例。`positive_cases` 应触发本 skill；`negative_cases`（小红书、微博、视频剪辑等不相关话题）不应触发。
+
+核对重点：负向话题不应被误路由到抖音流程；全自动用例（tc-11）应跳过交互式确认步骤。
+
+---
+
 ## 内容类型
 
 | 类型 | 特点 | 卡片结构 |
